@@ -1,0 +1,6 @@
+[submodule "ATT-frontend"]
+	path = ATT-frontend
+	url = https://github.com/xiaohan2004/ATT-frontend.git
+[submodule "ATT-backend"]
+	path = ATT-backend
+	url = https://github.com/xiaohan2004/ATT-backend.git
